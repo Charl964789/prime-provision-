@@ -1,0 +1,423 @@
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #222;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+.tagline {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+
+
+.header {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+h1 {
+  font-size: 2rem;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 3rem;
+  }
+}
+
+
+.header a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #2e7d32, #4caf50);
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  margin: 0.5rem;
+  background: #14532d;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.hero .btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 14px 22px;
+  border-radius: 5px;
+  background: #fff;
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero .btn.whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+
+.whatsapp {
+  background: #16a34a;
+}
+
+.featured, .why-us, .cta {
+  padding: 2rem;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+
+.products {
+  padding: 2rem;
+  background: url("../images/products/admin.jpg") center/cover no-repeat;
+}
+.products-section {
+  padding: 80px 20px;.featured {
+  padding: 80px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  max-width: 1100px;
+  margin: auto;
+ 
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 350px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.category {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.btn-product {
+  display: inline-block;
+  background: #2e7d32;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-product:hover {
+  background: #256628;
+}
+
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+
+
+.order-btn {
+  display: inline-block;
+  margin-top: 0.8rem;
+  background: #16a34a;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list li {
+  margin-bottom: 0.5rem;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-transform: uppercase; /* brand name can be uppercase */
+}
+
+.tagline {
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+  color: #555;
+}
+/* Contact Section */
+.contact-section {
+  background: linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)
+  ),
+  url("../images/products/admin.jpg") center/cover no-repeat;
+  
+}
+
+
+
+.contact-container {
+  max-width: 600px;
+  background: #fff;
+  margin: auto;
+  padding: 40px;
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.contact-container {
+  width: 100%;
+  padding: 25px;
+}
+
+
+.contact-container h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.contact-intro {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2e7d32;
+}
+.products-section {
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+
+
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background: #256628;
+}.btn-submit {
+  font-size: 1rem;
+  padding: 16px;
+}
+
+
+/* Tablets and above */
+@media (min-width: 768px) {
+  .contact-container {
+    max-width: 600px;
+    padding: 40px;
+  }
+
+}
+.featured {
+  padding: 60px 20px;
+  text-align: center;
+  background: url("../images/products/admin.jpg") center/cover no-repeat;
+}
+
+.featured h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a7f37;
+  margin: 6px 0;
+}
+
+
+
+
+.why-us {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.why-us ul {
+  list-style: none;
+  padding: 0;
+}
+
+.why-us li {
+  margin: 10px 0;
+  font-size: 1.05rem;
+}
+.cta {
+  padding: 80px 20px;
+  text-align: center;
+  background: #2e7d32;
+  color: #fff;
+}
+
+
